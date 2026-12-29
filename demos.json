@@ -2,6 +2,20 @@
   "schema": 1,
   "demos": [
     {
+      "id": "demo-01c7bd74e9985a11329e",
+      "title": "BlackShield - Cybersecurity Audit and Digital Resilience",
+      "description": "Security audit, risk assessment, application control, resilience testing, team management, reports, and correction recommendations.",
+      "product": "BlackShield",
+      "language": "en",
+      "url": "https://blackshield.juritechlabs.com/",
+      "duration": 307.4,
+      "ratio": "16:9",
+      "published": "2026-12-29",
+      "video": "https://github.com/JuriTech-Labs/Demos/releases/download/demo-01c7bd74e9985a11329e/demo.mp4",
+      "thumbnail": "media/demo-01c7bd74e9985a11329e.jpg",
+      "series": "series-bfe102a52d809640c18a0875"
+    },
+    {
       "id": "demo-50ba2556505232a9ecaa",
       "title": "BlackShield - Audit de cybersécurité et résilience numérique",
       "description": "Audit de sécurité, évaluation des risques, contrôle des applications, tests de résilience, gestion des équipes, rapports et recommandations de correction.",
