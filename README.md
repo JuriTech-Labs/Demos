@@ -5,6 +5,7 @@
 Collection de démonstrations vidéo des plateformes JuriTech Labs. Ce dépôt indépendant contient exclusivement la vitrine publique et les contenus expressément sélectionnés pour publication. Il ne contient pas le code applicatif privé.
 
 <!-- DEMOS:START -->
+- [BlackShield - Cybersecurity Audit und digitale Resilienz](https://github.com/JuriTech-Labs/Demos/releases/download/demo-6cc754abb69b01e6bdfc/demo.mp4) · DE · 16:9
 - [BlackShield - Cybersecurity Audit and Digital Resilience](https://github.com/JuriTech-Labs/Demos/releases/download/demo-01c7bd74e9985a11329e/demo.mp4) · EN · 16:9
 - [BlackShield - Audit de cybersécurité et résilience numérique](https://github.com/JuriTech-Labs/Demos/releases/download/demo-50ba2556505232a9ecaa/demo.mp4) · FR · 16:9
 - [SentinelAI - Ciberseguridad y gobernanza de agentes de IA](https://github.com/JuriTech-Labs/Demos/releases/download/demo-cf05764286dd1f2eb24a/demo.mp4) · ES · 16:9
