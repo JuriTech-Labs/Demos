@@ -2,6 +2,20 @@
   "schema": 1,
   "demos": [
     {
+      "id": "demo-b2c193608e9bcf7f8a91",
+      "title": "SentinelAI - Cybersecurity and Governance of AI Agents",
+      "description": "Monitoring AI agents, inventory and discovery, risk assessment, security policies, threat detection, incident management, integrations, compliance, and audit trail.",
+      "product": "SentinelAI",
+      "language": "en",
+      "url": "https://sentinelai.juritechlabs.com/",
+      "duration": 204.97,
+      "ratio": "16:9",
+      "published": "2026-12-29",
+      "video": "https://github.com/JuriTech-Labs/Demos/releases/download/demo-b2c193608e9bcf7f8a91/demo.mp4",
+      "thumbnail": "media/demo-b2c193608e9bcf7f8a91.jpg",
+      "series": "series-d6574ade00e4563500171305"
+    },
+    {
       "id": "demo-5ab56a54893f81699886",
       "title": "SentinelAI - Cybersécurité et gouvernance des agents IA",
       "description": "Surveillance des agents IA, inventaire et découverte, évaluation des risques, politiques de sécurité, détection des menaces, gestion des incidents, intégrations, conformité et piste d’audit.",
