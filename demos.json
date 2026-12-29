@@ -2,6 +2,20 @@
   "schema": 1,
   "demos": [
     {
+      "id": "demo-cf05764286dd1f2eb24a",
+      "title": "SentinelAI - Ciberseguridad y gobernanza de agentes de IA",
+      "description": "Monitoreo de agentes de IA, inventario y descubrimiento, evaluación de riesgos, políticas de seguridad, detección de amenazas, gestión de incidentes, integraciones, cumplimiento y auditoría.",
+      "product": "SentinelAI",
+      "language": "es",
+      "url": "https://sentinelai.juritechlabs.com/",
+      "duration": 214.02,
+      "ratio": "16:9",
+      "published": "2026-12-29",
+      "video": "https://github.com/JuriTech-Labs/Demos/releases/download/demo-cf05764286dd1f2eb24a/demo.mp4",
+      "thumbnail": "media/demo-cf05764286dd1f2eb24a.jpg",
+      "series": "series-d6574ade00e4563500171305"
+    },
+    {
       "id": "demo-9ba0e10bafd92d463a80",
       "title": "SentinelAI - Cybersicherheit und Governance von KI-Agenten",
       "description": "Überwachung von KI-Agenten, Inventar und Entdeckung, Risikobewertung, Sicherheitsrichtlinien, Bedrohungserkennung, Vorfallmanagement, Integrationen, Compliance und Prüfpfad.",
