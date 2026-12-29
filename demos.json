@@ -2,6 +2,20 @@
   "schema": 1,
   "demos": [
     {
+      "id": "demo-50ba2556505232a9ecaa",
+      "title": "BlackShield - Audit de cybersécurité et résilience numérique",
+      "description": "Audit de sécurité, évaluation des risques, contrôle des applications, tests de résilience, gestion des équipes, rapports et recommandations de correction.",
+      "product": "BlackShield",
+      "language": "fr",
+      "url": "https://blackshield.juritechlabs.com/",
+      "duration": 336.5,
+      "ratio": "16:9",
+      "published": "2026-12-29",
+      "video": "https://github.com/JuriTech-Labs/Demos/releases/download/demo-50ba2556505232a9ecaa/demo.mp4",
+      "thumbnail": "media/demo-50ba2556505232a9ecaa.jpg",
+      "series": "series-bfe102a52d809640c18a0875"
+    },
+    {
       "id": "demo-cf05764286dd1f2eb24a",
       "title": "SentinelAI - Ciberseguridad y gobernanza de agentes de IA",
       "description": "Monitoreo de agentes de IA, inventario y descubrimiento, evaluación de riesgos, políticas de seguridad, detección de amenazas, gestión de incidentes, integraciones, cumplimiento y auditoría.",
