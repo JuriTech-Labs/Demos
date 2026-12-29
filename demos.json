@@ -1,1 +1,19 @@
-{"schema":1,"demos":[]}
+{
+  "schema": 1,
+  "demos": [
+    {
+      "id": "demo-5ab56a54893f81699886",
+      "title": "SentinelAI - Cybersécurité et gouvernance des agents IA",
+      "description": "Surveillance des agents IA, inventaire et découverte, évaluation des risques, politiques de sécurité, détection des menaces, gestion des incidents, intégrations, conformité et piste d’audit.",
+      "product": "SentinelAI",
+      "language": "fr",
+      "url": "https://sentinelai.juritechlabs.com/",
+      "duration": 208.31,
+      "ratio": "16:9",
+      "published": "2026-12-29",
+      "video": "https://github.com/JuriTech-Labs/Demos/releases/download/demo-5ab56a54893f81699886/demo.mp4",
+      "thumbnail": "media/demo-5ab56a54893f81699886.jpg",
+      "series": "series-d6574ade00e4563500171305"
+    }
+  ]
+}

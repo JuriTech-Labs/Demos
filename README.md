@@ -5,7 +5,7 @@
 Collection de démonstrations vidéo des plateformes JuriTech Labs. Ce dépôt indépendant contient exclusivement la vitrine publique et les contenus expressément sélectionnés pour publication. Il ne contient pas le code applicatif privé.
 
 <!-- DEMOS:START -->
-Les démonstrations publiées apparaissent ici.
+- [SentinelAI - Cybersécurité et gouvernance des agents IA](https://github.com/JuriTech-Labs/Demos/releases/download/demo-5ab56a54893f81699886/demo.mp4) · FR · 16:9
 <!-- DEMOS:END -->
 
 ## Plateformes
