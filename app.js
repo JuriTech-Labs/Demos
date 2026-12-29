@@ -18,5 +18,21 @@ function card(x){let c=el("article","demo"),m=el("div","media"),v=el("video");v.
 function render(){const t=STR[lang];$("grid").replaceChildren();if(failed){$("status").textContent=t.error;return}if(!data){$("status").textContent=t.loading;return}const filter=$("product").value,search=$("search").value.trim().toLocaleLowerCase();const rows=chooseRows(data,lang).filter(x=>(!filter||x.product===filter)&&(!search||[x.title,x.product,x.description].join(" ").toLocaleLowerCase().includes(search)));$("status").textContent=rows.length?"":data.length?t.missing:t.empty;for(let x of rows)$("grid").append(card(x))}
 function products(){let old=$("product").value;$("product").replaceChildren(el("option",null,STR[lang].all));$("product").options[0].value="";for(let p of [...new Set((data||[]).map(x=>x.product))].sort()){let e=el("option",null,p);e.value=p;$("product").append(e)}$("product").value=old}
 function translate(){document.documentElement.lang=lang;$("lang").value=lang;const manage=$("manage-demos");if(manage)manage.href="https://coreplus.juritechlabs.com/studio/video/demo?manage=1&lang="+lang;for(let e of document.querySelectorAll("[data-i]"))e.textContent=STR[lang][e.dataset.i];document.querySelector("h1").style.whiteSpace="pre-line";$("search").placeholder=STR[lang].placeholder;products();render()}
-$("search").addEventListener("input",render);$("product").addEventListener("change",render);$("lang").addEventListener("change",e=>{lang=STR[e.target.value]?e.target.value:"fr";try{localStorage.setItem("demo-lang",lang);const url=new URL(location.href);url.searchParams.set("lang",lang);history.replaceState(null,"",url)}catch{}translate()});translate();
-fetch("demos.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(x=>{if(x.schema!==1||!Array.isArray(x.demos))throw Error();data=x.demos.filter(safeRow);products();render()}).catch(()=>{failed=true;render()});
+let refreshSeq=0;
+async function refreshCollection(){
+ const seq=++refreshSeq;
+ try{
+  const r=await fetch("demos.json",{cache:"no-store"});
+  if(!r.ok)throw Error();
+  const x=await r.json();if(x.schema!==1||!Array.isArray(x.demos))throw Error();
+  if(seq!==refreshSeq)return;
+  const next=x.demos.filter(safeRow),changed=failed||!data||JSON.stringify(data)!==JSON.stringify(next);
+  failed=false;
+  if(changed){data=next;products();render()}
+ }catch{if(seq===refreshSeq&&!data){failed=true;render()}}
+}
+$("search").addEventListener("input",render);$("product").addEventListener("change",render);
+$("lang").addEventListener("change",e=>{lang=STR[e.target.value]?e.target.value:"fr";try{localStorage.setItem("demo-lang",lang);const url=new URL(location.href);url.searchParams.set("lang",lang);history.replaceState(null,"",url)}catch{}translate();void refreshCollection()});
+window.addEventListener("focus",()=>void refreshCollection());
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")void refreshCollection()});
+translate();void refreshCollection();
